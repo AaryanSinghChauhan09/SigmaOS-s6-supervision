@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-s6-supervision: s6 supervision component model.
 //!
 //! Real implementation: supervisions, events, validation, deterministic storage.
