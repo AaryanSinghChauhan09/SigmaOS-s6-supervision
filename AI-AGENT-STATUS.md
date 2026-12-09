@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-s6-supervision
 - **Description:** s6 supervision
-- **Implementation:** Rust crate — 2 source file(s), ~98 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~543 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
-- **Working tree:** clean
+- **Last commit:** s6-supervision: s6-rc service-dir model + dep ordering (2026-12-09)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
