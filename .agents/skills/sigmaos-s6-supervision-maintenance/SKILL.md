@@ -1,6 +1,6 @@
 ---
 name: sigmaos-s6-supervision-maintenance
-description: Maintain SigmaOS-s6-supervision (system): s6 supervision
+description: "Maintain SigmaOS-s6-supervision (system): s6 supervision"
 ---
 
 # SigmaOS-s6-supervision Maintenance & Parity Skill
