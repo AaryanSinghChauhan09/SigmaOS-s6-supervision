@@ -14,3 +14,7 @@ depends_on = []
 status = "Implemented"
 test_evidence = "Compiles and passes AAA unit tests"
 next_milestone = "Hardware and runtime integration"
+
+[swap]
+category = "init"
+variant = "SigmaOS-system"
