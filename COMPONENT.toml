@@ -3,7 +3,7 @@ name = "SigmaOS-s6-supervision"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "s6 supervision"
+description = "SigmaOS-s6-supervision — Init System component for SigmaOS."
 upstream = []
 
 [contract]
