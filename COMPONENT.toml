@@ -7,7 +7,7 @@ description = "s6-supervision — s6/s6-rc service-directory model plus backend"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-s6-supervision"]
 depends_on = []
 
 [maturity]
