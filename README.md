@@ -1,6 +1,6 @@
 # SigmaOS-s6-supervision
 
-- **Description:** s6 supervision
+- **Description:** SigmaOS-s6-supervision — Init System component for SigmaOS.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~543 non-empty LOC
 - **Tests:** `tests/` present
