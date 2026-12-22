@@ -4,7 +4,7 @@ s6 supervision
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-s6-supervision`
 - **Maturity:** Implemented
 - **Language:** rust
 
