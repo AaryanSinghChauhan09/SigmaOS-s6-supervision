@@ -3,7 +3,7 @@ name = "SigmaOS-s6-supervision"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS s6-supervision component - backend dispatch"
+description = "s6-supervision — s6/s6-rc service-directory model plus backend"
 
 [lib]
 name = "s6_supervision"
