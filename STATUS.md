@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** s6-supervision — s6/s6-rc service-directory model plus backend
+- **Description:** S6/s6-rc service-directory model plus backend
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-s6-supervision` · Version `0.1.0` · Kind `init_system` · Category `Init System`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
