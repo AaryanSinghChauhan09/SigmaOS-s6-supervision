@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "s6-supervision — s6/s6-rc service-directory model plus backend"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
